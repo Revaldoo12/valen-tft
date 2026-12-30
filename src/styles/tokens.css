@@ -1,0 +1,90 @@
+:root {
+  --font-display: 'Outfit', 'DM Sans', system-ui, sans-serif;
+  --font-sans: 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Quiet Luxury Obsidian OLED + Champagne Gold */
+  --bg-canvas: #05070b;
+  --bg-canvas-top: #0d1320;
+  --bg-surface: #0b0f17;
+  --bg-surface-2: #121824;
+  --bg-surface-hover: #182030;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-gold: rgba(226, 184, 87, 0.36);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --text-primary: #f5f7fa;
+  --text-secondary: #9aa7b8;
+  --text-muted: #68768a;
+
+  --accent: #cfa042;
+  --accent-bright: #e8c16a;
+  --accent-text: #080a0f;
+  --accent-soft: rgba(226, 184, 87, 0.11);
+  --accent-border: rgba(226, 184, 87, 0.42);
+
+  --hextech-teal: #2dd4bf;
+  --hextech-teal-soft: rgba(45, 212, 191, 0.11);
+
+  --status-good: #34d399;
+  --status-good-soft: rgba(52, 211, 153, 0.11);
+  --status-warn: #f59e0b;
+  --status-warn-soft: rgba(245, 158, 11, 0.12);
+  --status-bad: #f87171;
+  --status-bad-soft: rgba(248, 113, 113, 0.12);
+
+  /* TFT Champion Cost Colors */
+  --cost-1: #8b9bb0;
+  --cost-2: #34d399;
+  --cost-3: #60a5fa;
+  --cost-4: #c084fc;
+  --cost-5: #e8c16a;
+
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.36);
+  --shadow-elevated: 0 20px 48px rgba(0, 0, 0, 0.62);
+  --shadow-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+[data-theme='light'] {
+  --bg-canvas: #f4f5f7;
+  --bg-canvas-top: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f1f3f6;
+  --bg-surface-hover: #e7ebf0;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-gold: rgba(161, 112, 20, 0.38);
+  --border-strong: rgba(15, 23, 42, 0.18);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --accent: #a17014;
+  --accent-bright: #8a5e0d;
+  --accent-text: #ffffff;
+  --accent-soft: rgba(161, 112, 20, 0.09);
+  --accent-border: rgba(161, 112, 20, 0.4);
+
+  --hextech-teal: #0d9488;
+  --hextech-teal-soft: rgba(13, 148, 136, 0.1);
+
+  --status-good: #15803d;
+  --status-good-soft: rgba(21, 128, 61, 0.1);
+  --status-warn: #b45309;
+  --status-warn-soft: rgba(180, 83, 9, 0.1);
+  --status-bad: #b91c1c;
+  --status-bad-soft: rgba(185, 28, 28, 0.1);
+
+  --cost-1: #64748b;
+  --cost-2: #15803d;
+  --cost-3: #2563eb;
+  --cost-4: #9333ea;
+  --cost-5: #b45309;
+
+  --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.06);
+  --shadow-elevated: 0 18px 40px rgba(15, 23, 42, 0.14);
+  --shadow-bevel: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
